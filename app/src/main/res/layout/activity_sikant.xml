@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ganurn"
+    tools:context=".Sikant">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:fontFamily="@font/fontko"
+            android:textSize="20sp"
+            android:text="PLAYER:"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="315dp"/>
+
+        <TextView
+            android:id="@+id/txtDisplay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="160dp"
+            android:layout_marginTop="315dp"
+            android:fontFamily="@font/fontko"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/sikant"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="1091px"
+                android:layout_height="427px"
+                android:background="@drawable/high"
+                android:layout_marginTop="30dp"/>
+
+            <ImageView
+                android:layout_width="1062px"
+                android:layout_height="1369px"
+                android:layout_marginTop="20dp"
+                android:layout_gravity="center"
+                android:layout_marginRight="-4dp"
+                android:background="@drawable/game"/>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/guess_card"
+            android:layout_width="563px"
+            android:layout_height="392px"
+            android:background="@drawable/guess_card"
+            android:layout_marginLeft="120dp"
+            android:layout_gravity="center"/>
+
+        <ImageView
+            android:id="@+id/your_card"
+            android:layout_width="258px"
+            android:layout_height="392px"
+            android:background="@drawable/blank"
+            android:layout_marginRight="140dp"
+            android:layout_gravity="center"/>
+        <ImageButton
+            android:id="@+id/start_but"
+            android:layout_width="458px"
+            android:layout_height="133px"
+            android:layout_marginTop="210dp"
+            android:padding="0dp"
+            android:background="@null"
+            android:scaleType="fitCenter"
+            android:layout_gravity="center"
+            android:src="@drawable/start_button_high"/>
+
+        <ImageButton
+            android:id="@+id/high_but"
+            android:layout_width="416px"
+            android:layout_height="133px"
+            android:layout_gravity="center"
+            android:layout_marginTop="300dp"
+            android:layout_marginRight="130dp"
+            android:background="@drawable/high_button_high"/>
+
+        <ImageButton
+            android:id="@+id/low_but"
+            android:layout_width="416px"
+            android:layout_height="133px"
+            android:layout_gravity="center"
+            android:layout_marginTop="300dp"
+            android:layout_marginLeft="130dp"
+            android:background="@drawable/low_button_high"/>
+
+        <TextView
+            android:id="@+id/result_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:fontFamily="@font/fontko"
+            android:textSize="20sp"
+            android:layout_gravity="center"
+            android:text="Welcome!"
+            android:layout_marginBottom="150dp"/>
+        <TextView
+            android:id="@+id/guesses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:fontFamily="@font/fontko"
+            android:textSize="25sp"
+            android:layout_gravity="bottom"
+            android:text="Guess: 5"
+            android:layout_marginLeft="20dp"
+            android:layout_marginBottom="175dp"/>
+        <TextView
+            android:id="@+id/score"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:fontFamily="@font/fontko"
+            android:textSize="25sp"
+            android:layout_gravity="bottom"
+            android:text="Score: 0"
+            android:layout_marginLeft="320dp"
+            android:layout_marginBottom="175dp"/>
+
+        <ImageView
+            android:layout_width="1080px"
+            android:layout_height="2401px"
+            android:background="@drawable/vignette"/>
+
+        <ImageView
+            android:layout_width="1080px"
+            android:layout_height="2401px"
+            android:background="@drawable/noise"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
